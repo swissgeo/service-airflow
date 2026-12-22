@@ -25,6 +25,7 @@ dev = [
 ]
 
 [tool.uv]
+exclude-newer = "3 days" # Set per project so that uv.lock does not depend on the global uv config
 package = false # Not a package, the files in src/ are copied into the Airflow image
 
 #===============================================================================
